@@ -88,7 +88,7 @@ This also speeds up the overall role.
 |`scm_clean`|""|no|bool|Remove local modifications before updating.|
 |`scm_delete_on_update`|""|no|bool|Remove the repository completely before updating.|
 |`scm_track_submodules`|""|no|bool|Track submodules latest commit on specified branch.|
-|`scm_update_on_launch`|""|no|bool|Before an update to the local repository before launching a job with this project.|
+|`scm_update_on_launch`|""|no|bool|Perform an update to the local repository before launching a job with this project.|
 |`scm_update_cache_timeout`|""|no|str|Cache Timeout to cache prior project syncs for a certain number of seconds. Only valid if scm_update_on_launch is to true, otherwise ignored.|
 |`allow_override`|""|no|str|Allow changing the SCM branch or revision in a job template that uses this project.|
 |`timeout`|""|no|int|The amount of time (in seconds) to run before the SCM Update is canceled. A value of 0 means no timeout.|
